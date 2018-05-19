@@ -1,0 +1,1 @@
+© 2018 [Build Battle 3](https://www.spigotmc.org/resources/buildbattle-1-8.44703/) | Created by [Plajer's Lair](https://github.com/Plajer-Lair) and maintained by [Plajer](https://www.spigotmc.org/members/plajer.423193/)
