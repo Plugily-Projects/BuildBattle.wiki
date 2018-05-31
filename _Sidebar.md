@@ -1,7 +1,7 @@
 ## [Home](https://github.com/Plajer-Lair/BuildBattle/wiki)
 ### **General**
 * One
-* Two
+* [Free maps](https://github.com/Plajer-Lair/BuildBattle/wiki/BuildBattle-maps)
 * Three
 
 ### **Support**
