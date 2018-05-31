@@ -5,7 +5,7 @@
 * Three
 
 ### **Support**
-* Many support
+* [Setup tutorial](https://github.com/Plajer-Lair/BuildBattle/wiki/setup)
 * gut english
 * deutsch too
 
