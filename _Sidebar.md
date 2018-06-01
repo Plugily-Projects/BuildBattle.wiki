@@ -1,4 +1,4 @@
-![](https://i.imgur.com/hQ270Do.png)
+![](https://i.imgur.com/M4TL0OH.png)
 ### **General**
 * [Home](https://github.com/Plajer-Lair/BuildBattle/wiki)
 * [Free maps](https://github.com/Plajer-Lair/BuildBattle/wiki/BuildBattle-maps)
