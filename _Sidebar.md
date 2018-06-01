@@ -8,8 +8,7 @@
 
 ### **Support**
 * [Setup tutorial](https://github.com/Plajer-Lair/BuildBattle/wiki/setup)
-* gut english
-* deutsch too
+* [Plugin files explained](https://github.com/Plajer-Lair/BuildBattle/wiki/Plugin-files-explained)
 
 ### **Developement space**
 * [Developer API](https://github.com/Plajer-Lair/BuildBattle/wiki/API)
