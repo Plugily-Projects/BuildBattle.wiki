@@ -2,6 +2,7 @@
 ### **General**
 * [Home](https://github.com/Plajer-Lair/BuildBattle/wiki)
 * [Free maps](https://github.com/Plajer-Lair/BuildBattle/wiki/BuildBattle-maps)
+* [Plugin addons](https://github.com/Plajer-Lair/BuildBattle/wiki/Addons)
 * [PAPI Placeholders](https://github.com/Plajer-Lair/BuildBattle/wiki/Placeholders)
 
 ### **Support**
