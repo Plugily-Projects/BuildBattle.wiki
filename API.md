@@ -1,0 +1,132 @@
+# Developer API
+#### Full java documentation: https://plajer-lair.github.io/BuildBattle/
+
+## Table of contents
+* [API Events](https://github.com/Plajer-Lair/BuildBattle/wiki/API#events)
+* [Stats storage](https://github.com/Plajer-Lair/BuildBattle/wiki/API#stats-storage)
+
+❗️ **Contents may be not up to date! Please use java docs instead. Here you can only get some simple examples.**
+
+# Events
+* [BBGameJoinEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgamejoinevent-cancellable)
+* [BBGameLeaveEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgameleaveevent)
+* [BBGameStartEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgamestartevent)
+* [BBGameEndEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgameendevent)
+* BBGameStateChangeEvent
+
+
+***
+
+### **BBGameJoinEvent** (**Cancellable**)
+
+The event is called when a player is trying to join an arena.
+
+**Example:**
+```java
+    @EventHandler
+    public void onGameJoin(BBGameJoinEvent e){
+        e.getPlayer().sendMessage("You have joined " + e.getArena().getID());
+        e.setCancelled(true);
+        e.getPlayer().sendMessage("Or maybe not? :D");
+    }
+```
+
+> **event#getPlayer()** - returns player involved in this event
+
+> **event#getArena()** - returns existing arena where player is attempting to join
+
+
+***
+
+
+### **BBGameStartEvent**
+
+The event is called when arena starts.
+
+**Example:**
+```java
+    @EventHandler
+    public void onGameStart(BBGameStartEvent e){
+        for(Player p : e.getArena().getPlayers()){
+            p.sendMessage("Game has started!");
+        }
+    }
+```
+
+> **event#getArena()** - returns event arena
+
+***
+
+
+### **BBGameLeaveEvent**
+
+The event is called when a player is trying to leave an arena.
+
+**Example:**
+```java
+    @EventHandler
+    public void onGameQuit(BBGameLeaveEvent e){
+        e.getPlayer().sendMessage("You have quitted" + e.getArena().getID());
+    }
+```
+
+> **event#getPlayer()** - returns player involved in this event
+
+> **event#getArena()** - returns existing arena what player is attempting to leave
+
+
+***
+
+
+### **BBGameEndEvent**
+
+The event is called when a game has ended.
+
+**Example:**
+```java
+    @EventHandler
+    public void onGameStop(BBGameStartEvent e){
+        for(Player p : e.getArena().getPlayers()){
+            p.sendMessage("Cool game? Maybe play again?");
+        }
+    }
+```
+
+> **event#getArena()** - returns existing arena that is stopped
+
+***
+
+# Stats storage
+
+## Table of contents
+* [Retrieving online players stats](https://github.com/Plajer/BuildBattle/wiki/API#retrieving-online-players-stats)
+* Retrieving offline players stats (soon)
+* [Statistic types](https://github.com/Plajer/BuildBattle/wiki/API#available-statistic-types)
+
+### **Retrieving online players stats**
+
+You can easily get online players stats using BB3 API - Stats Storage class.
+
+**Example:**
+```java
+    public int getWins(Player p){
+        return StatsStorage.getUserStats(p, StatsStorage.StatisticType.WINS);
+    }
+```
+
+Very easy, right?
+
+
+***
+
+
+### **Available statistic types**
+| Statistic name (enum) | Statistic identifier (string) (for advanced things) | Type |
+|-----------------------|-----------------------------------------------------|------|
+| BLOCKS_BROKEN         | blocksbroken                                        | int  |
+| BLOCKS_PLACED         | blocksplaced                                        | int  |
+| GAMES_PLAYED          | gamesplayed                                         | int  |
+| WINS                  | wins                                                | int  |
+| LOSES                 | loses                                               | int  |
+| HIGHEST_WIN           | highestwin                                          | int  |
+| PARTICLES_USED        | particles                                           | int  |
