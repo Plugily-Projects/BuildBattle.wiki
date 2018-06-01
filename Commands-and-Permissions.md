@@ -27,6 +27,7 @@
 | /bba reload                             | buildbattle.admin.reload                                                                                                                                 | Reloads all game instances **they will be stopped**             |
 | ~~/bba addsign [arena]~~ **Deprecated** | **Command itself is deprecated and was removed**  buildbattle.admin.sign.create (creating signs by hand) buildbattle.admin.sign.break (destroying signs) | Adds new sign for specified arena                               |
 | /bba delete [arena]                     | buildbattle.admin.delete                                                                                                                                 | Deletes specified arena                                         |
+| /bba addplot [arena]                    | buildbattle.admin.addplot                                                                                                                                | Adds new plot to the arena                                      |
 | /bba addnpc                             | buildbattle.admin.addnpc                                                                                                                                 | Spawn floor changer NPC at your location, **requires Citizens** |
 
 ## Basic permissions
