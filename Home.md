@@ -1,7 +1,7 @@
 
 <p align="right"><b>Use sidebar to move around wiki -></b></p>
 
-![](https://i.imgur.com/A3B216G.png)
+![](https://i.imgur.com/dplq0h0.png)
 ## Build Battle 3 official wiki!
 
 | Commands and Permissions                                                                             | Simple arena setup                                                          | Maps                                                                          | Developers API                                                        |
