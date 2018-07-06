@@ -1,6 +1,3 @@
-
-<p align="right"><b>Use sidebar to move around wiki -></b></p>
-
 ![](https://i.imgur.com/dplq0h0.png)
 ## Build Battle 3 official wiki!
 
