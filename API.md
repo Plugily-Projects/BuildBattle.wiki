@@ -24,7 +24,7 @@ The event is called when a player is trying to join an arena.
 **Example:**
 ```java
     @EventHandler
-    public void onGameJoin(BBGameJoinEvent e){
+    public void onGameJoin(BBGameJoinEvent event){
         e.getPlayer().sendMessage("You have joined " + e.getArena().getID());
         e.setCancelled(true);
         e.getPlayer().sendMessage("Or maybe not? :D");
@@ -46,7 +46,7 @@ The event is called when arena starts.
 **Example:**
 ```java
     @EventHandler
-    public void onGameStart(BBGameStartEvent e){
+    public void onGameStart(BBGameStartEvent event){
         for(Player p : e.getArena().getPlayers()){
             p.sendMessage("Game has started!");
         }
@@ -65,7 +65,7 @@ The event is called when a player is trying to leave an arena.
 **Example:**
 ```java
     @EventHandler
-    public void onGameQuit(BBGameLeaveEvent e){
+    public void onGameQuit(BBGameLeaveEvent event){
         e.getPlayer().sendMessage("You have quitted" + e.getArena().getID());
     }
 ```
@@ -85,7 +85,7 @@ The event is called when a game has ended.
 **Example:**
 ```java
     @EventHandler
-    public void onGameStop(BBGameStartEvent e){
+    public void onGameStop(BBGameStartEvent event){
         for(Player p : e.getArena().getPlayers()){
             p.sendMessage("Cool game? Maybe play again?");
         }
@@ -100,7 +100,7 @@ The event is called when a game has ended.
 
 ## Table of contents
 * [Retrieving online players stats](https://github.com/Plajer/BuildBattle/wiki/API#retrieving-online-players-stats)
-* Retrieving offline players stats (soon)
+* Accessing sorted all players statistics (soon)
 * [Statistic types](https://github.com/Plajer/BuildBattle/wiki/API#available-statistic-types)
 
 ### **Retrieving online players stats**
