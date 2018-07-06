@@ -99,9 +99,9 @@ The event is called when a game has ended.
 # Stats storage
 
 ## Table of contents
-* [Retrieving online players stats](https://github.com/Plajer/BuildBattle/wiki/API#retrieving-online-players-stats)
+* [Retrieving online players stats](https://github.com/Plajer-Lair/BuildBattle/wiki/API#retrieving-online-players-stats)
 * Accessing sorted all players statistics (soon)
-* [Statistic types](https://github.com/Plajer/BuildBattle/wiki/API#available-statistic-types)
+* [Statistic types](https://github.com/Plajer-Lair/BuildBattle/wiki/API#available-statistic-types)
 
 ### **Retrieving online players stats**
 
