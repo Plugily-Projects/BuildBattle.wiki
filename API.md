@@ -4,6 +4,8 @@
 ## Table of contents
 * [API Events](https://github.com/Plajer-Lair/BuildBattle/wiki/API#events)
 * [Stats storage](https://github.com/Plajer-Lair/BuildBattle/wiki/API#stats-storage)
+* Manipulating player join/leave attempts (soon)
+
 
 ❗️ **Contents may be not up to date! Please use java docs instead. Here you can only get some simple examples.**
 
