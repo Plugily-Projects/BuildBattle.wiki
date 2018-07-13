@@ -7,7 +7,7 @@
 * [PAPI Placeholders](https://github.com/Plajer-Lair/BuildBattle/wiki/Placeholders)
 
 ### **Support**
-* [Setup tutorial](https://github.com/Plajer-Lair/BuildBattle/wiki/setup)
+* [Setup tutorial](https://www.youtube.com/watch?v=cDwYB-7eP-0)
 * [FAQ](https://github.com/Plajer-Lair/BuildBattle/wiki/Frequently-Asked-Questions) - Problems & tips
 * [Plugin files explained](https://github.com/Plajer-Lair/BuildBattle/wiki/Plugin-files-explained)
 
