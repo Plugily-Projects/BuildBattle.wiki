@@ -8,11 +8,13 @@
 ❗️ **Contents may be not up to date! Please use java docs instead. Here you can only get some simple examples.**
 
 # Events
-* [BBGameJoinEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgamejoinevent-cancellable)
-* [BBGameLeaveEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgameleaveevent)
-* [BBGameStartEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgamestartevent)
-* [BBGameEndEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgameendevent)
-* [BBGameStateChangeEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgamestatechangeevent)
+`Event name [since] [extra attributes]`
+* BBEvent [3.0.0] [Generic event]
+* [BBGameJoinEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgamejoinevent-cancellable) [3.0.0] [Cancellable]
+* [BBGameLeaveEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgameleaveevent) [3.0.0]
+* [BBGameStartEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgamestartevent) [3.0.0]
+* [BBGameEndEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgameendevent) [3.0.0]
+* [BBGameStateChangeEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgamestatechangeevent) [3.0.0]
 
 
 ***
