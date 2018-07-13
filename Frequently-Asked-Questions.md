@@ -1,7 +1,5 @@
 # Frequently Asked Questions
 
-❗️ **This section is not finished yet! More information will be here as soon as possible.**
-
 ## Table of contents
 * [What versions do support Build Battle 3?](https://github.com/Plajer-Lair/BuildBattle/wiki/Frequently-Asked-Questions#supported-versions-of-village-defense-3)
 * [Players can't join through signs](https://github.com/Plajer-Lair/BuildBattle/wiki/Frequently-Asked-Questions#players-cant-join-through-signs)
