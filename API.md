@@ -63,7 +63,7 @@ The event is called when a player is trying to join an arena.
 
 ### **BBGameStartEvent**
 
-The event is called when arena starts.
+The event is called when the arena starts.
 
 **Example:**
 ```java
@@ -148,7 +148,7 @@ The event is called when a game arena state has changed.
 
 ## Table of contents
 * [Retrieving online players stats](https://github.com/Plajer-Lair/BuildBattle/wiki/API#retrieving-online-players-stats)
-* Accessing sorted all players statistics (soon)
+* [Requesting sorted statistics of all players](https://github.com/Plajer-Lair/Village_Defense/wiki/API#requesting-sorted-statistics-of-all-players)
 * [Statistic types](https://github.com/Plajer-Lair/BuildBattle/wiki/API#available-statistic-types)
 
 ### **Retrieving online players stats**
@@ -163,6 +163,27 @@ You can easily get online players stats using BB3 API - Stats Storage class.
 ```
 
 Very easy, right?
+
+
+***
+
+
+### **Requesting sorted statistics of all players**
+
+To access sorted statistics hMap with players you must call it from StatsStorage class.
+
+**Example:**
+```java
+    public void printBestStats(StatsStorage.StatisticType statistic){
+        Map<UUID, Integer> statsMap = StatsStorage.getStats(statistic);
+        UUID[] uuidsArray = (UUID[]) StatsStorage.getStats(statistic).keySet().toArray();
+        for(int i = 0; i < 10; i++){
+            Bukkit.broadcastMessage("#" + i + " UUID: " + uuidsArray[i] + ", stats: " + statsMap.get(uuidsArray[i]));
+        }
+    }
+```
+
+❗️ **Be aware of IndexOutOfBoundsException as the list might be not enough big**
 
 
 ***
