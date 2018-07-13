@@ -12,7 +12,7 @@
 * [BBGameLeaveEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgameleaveevent)
 * [BBGameStartEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgamestartevent)
 * [BBGameEndEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgameendevent)
-* BBGameStateChangeEvent
+* [BBGameStateChangeEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgamestatechangeevent)
 
 
 ***
@@ -24,10 +24,10 @@ The event is called when a player is trying to join an arena.
 **Example:**
 ```java
     @EventHandler
-    public void onGameJoin(BBGameJoinEvent e){
-        e.getPlayer().sendMessage("You have joined " + e.getArena().getID());
-        e.setCancelled(true);
-        e.getPlayer().sendMessage("Or maybe not? :D");
+    public void onGameJoin(BBGameJoinEvent event){
+        event.getPlayer().sendMessage("You have joined " + event.getArena().getID());
+        event.setCancelled(true);
+        event.getPlayer().sendMessage("Or maybe not? :D");
     }
 ```
 
@@ -46,8 +46,8 @@ The event is called when arena starts.
 **Example:**
 ```java
     @EventHandler
-    public void onGameStart(BBGameStartEvent e){
-        for(Player p : e.getArena().getPlayers()){
+    public void onGameStart(BBGameStartEvent event){
+        for(Player p : event.getArena().getPlayers()){
             p.sendMessage("Game has started!");
         }
     }
@@ -65,8 +65,8 @@ The event is called when a player is trying to leave an arena.
 **Example:**
 ```java
     @EventHandler
-    public void onGameQuit(BBGameLeaveEvent e){
-        e.getPlayer().sendMessage("You have quitted" + e.getArena().getID());
+    public void onGameQuit(BBGameLeaveEvent event){
+        event.getPlayer().sendMessage("You have quitted" + e.getArena().getID());
     }
 ```
 
@@ -85,12 +85,38 @@ The event is called when a game has ended.
 **Example:**
 ```java
     @EventHandler
-    public void onGameStop(BBGameStartEvent e){
-        for(Player p : e.getArena().getPlayers()){
+    public void onGameStop(BBGameStartEvent event){
+        for(Player p : event.getArena().getPlayers()){
             p.sendMessage("Cool game? Maybe play again?");
         }
     }
 ```
+
+> **event#getArena()** - returns existing arena that is stopped
+
+
+***
+
+
+### **BBGameStateChangeEvent**
+
+The event is called when a game arena state has changed.
+
+**Example:**
+```java
+    @EventHandler
+    public void onGameStop(BBGameStateChangeEvent event){
+        ArenaState prev = event.getPreviousState();
+        ArenaState curr = event.getState();
+        for(Player p : event.getArena().getPlayers()){
+            p.sendMessage("Game state changed from " + prev.getFormattedName() + " to " + curr.getFormattedName());
+        }
+    }
+```
+
+> **event.getPreviousState()** - returns arena state before change
+
+> **event.getState()** - returns current arena state
 
 > **event#getArena()** - returns existing arena that is stopped
 
