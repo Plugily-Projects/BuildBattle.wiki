@@ -35,6 +35,10 @@ The event is called **everytime** any Build Battle event is called because it's 
 
 > **event#getArena()** - returns event arena for which event was called
 
+
+***
+
+
 ### **BBGameJoinEvent** (**Cancellable**)
 
 The event is called when a player is trying to join an arena.
