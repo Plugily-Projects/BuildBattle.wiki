@@ -8,6 +8,7 @@
 
 ### **Support**
 * [Setup tutorial](https://github.com/Plajer-Lair/BuildBattle/wiki/setup)
+* [FAQ](https://github.com/Plajer-Lair/BuildBattle/wiki/Frequently-Asked-Questions) - Problems & tips
 * [Plugin files explained](https://github.com/Plajer-Lair/BuildBattle/wiki/Plugin-files-explained)
 
 ### **Developement space**
