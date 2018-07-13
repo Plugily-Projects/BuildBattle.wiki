@@ -24,7 +24,7 @@ The event is called when a player is trying to join an arena.
 **Example:**
 ```java
     @EventHandler
-    public void onGameJoin(BBGameJoinEvent event){
+    public void onGameJoin(BBGameJoinEvent e){
         e.getPlayer().sendMessage("You have joined " + e.getArena().getID());
         e.setCancelled(true);
         e.getPlayer().sendMessage("Or maybe not? :D");
@@ -46,7 +46,7 @@ The event is called when arena starts.
 **Example:**
 ```java
     @EventHandler
-    public void onGameStart(BBGameStartEvent event){
+    public void onGameStart(BBGameStartEvent e){
         for(Player p : e.getArena().getPlayers()){
             p.sendMessage("Game has started!");
         }
@@ -65,7 +65,7 @@ The event is called when a player is trying to leave an arena.
 **Example:**
 ```java
     @EventHandler
-    public void onGameQuit(BBGameLeaveEvent event){
+    public void onGameQuit(BBGameLeaveEvent e){
         e.getPlayer().sendMessage("You have quitted" + e.getArena().getID());
     }
 ```
@@ -85,7 +85,7 @@ The event is called when a game has ended.
 **Example:**
 ```java
     @EventHandler
-    public void onGameStop(BBGameStartEvent event){
+    public void onGameStop(BBGameStartEvent e){
         for(Player p : e.getArena().getPlayers()){
             p.sendMessage("Cool game? Maybe play again?");
         }
