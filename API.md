@@ -9,7 +9,7 @@
 
 # Events
 `Event name [since] [extra attributes]`
-* BBEvent [3.0.0] [Generic event]
+* [BBEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbevent-generic) [3.0.0] [Generic event]
 * [BBGameJoinEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgamejoinevent-cancellable) [3.0.0] [Cancellable]
 * [BBGameLeaveEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgameleaveevent) [3.0.0]
 * [BBGameStartEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgamestartevent) [3.0.0]
@@ -18,6 +18,22 @@
 
 
 ***
+
+### **BBEvent** (**Generic**)
+
+The event is called **everytime** any Build Battle event is called because it's a generic event.
+
+**Example:**
+```java
+    @EventHandler
+    public void onEventCall(BBEvent event){
+        if(event instanceof BBGameChangeStateEvent){
+            Bukkit.getConsoleSender().sendMessage("BBGameChangeStateEvent was called!");
+        }
+    }
+```
+
+> **event#getArena()** - returns event arena for which event was called
 
 ### **BBGameJoinEvent** (**Cancellable**)
 
