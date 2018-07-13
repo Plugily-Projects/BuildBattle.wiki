@@ -7,11 +7,12 @@
 ## Commands and permissions
 `[required argument]    (optional argument)`
 ### 🔵 Player commands
-| Command                   | Permission                                               | Description                                                 |
-|---------------------------|----------------------------------------------------------|-------------------------------------------------------------|
-| /bb join [arena]          | buildbattle.join.%arena% buildbattle.join.* (all arenas) | Joins specified arena                                       |
-| /bb stats (online player) | none                                                     | Shows your stats                                            |
-| /bb leave                 | none                                                     | Quits current game. You can disable game quit in config.yml |
+| Command                    | Permission                                                      | Description                                                 |
+|----------------------------|-----------------------------------------------------------------|-------------------------------------------------------------|
+| /bb join [arena]           | buildbattle.join.%arena% buildbattle.join.* (all arenas)        | Joins specified arena                                       |
+| /bb randomjoin [solo/team] | **requires permission buildbattle.join.* to access all arenas** | Joins random arena of specified game mode                   |
+| /bb stats (online player)  | none                                                            | Shows your stats                                            |
+| /bb leave                  | none                                                            | Quits current game. You can disable game quit in config.yml |
 
 ### 🔴 Admin commands
 💡 **You can use `buildbattle.admin.*` permission to give all admin commands permission**
