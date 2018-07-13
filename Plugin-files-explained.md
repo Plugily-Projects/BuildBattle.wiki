@@ -62,6 +62,7 @@ To change locale of plugin go to **config.yml** and modify **locale** value.
 * default (English)
 * pl (Polish/Polski)
 * de (German/Deutsch) (by Tigerkatze)
+* es (Spanish/Español) (by POEditor contributors)
 
 ***
 
