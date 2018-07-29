@@ -34,7 +34,7 @@ config.yml is very well commented. No need to explain more any part of it.
 
 **Part of config.yml**
 
-![](https://i.imgur.com/udkscED.png)
+![](https://i.imgur.com/EqhcIrk.png)
 
 ***
 
@@ -63,6 +63,10 @@ To change locale of plugin go to **config.yml** and modify **locale** value.
 * pl (Polish/Polski)
 * de (German/Deutsch) (by Tigerkatze)
 * es (Spanish/Español) (by POEditor contributors)
+* hu (Hungarian/Magyar) (by POEditor contributors)
+* vn (Vietnamese/Việt) (by POEditor contributors)
+* zh (Chinese (Simplified)/简体中文) (by POEditor contributors)
+* kr (Korean/한국의) (by POEditor contributors)
 
 ***
 
