@@ -59,14 +59,14 @@ To change locale of plugin go to **config.yml** and modify **locale** value.
 ![](https://i.imgur.com/avlfYLU.png)
 
 **Valid localizations:**
-* default (English)
-* pl (Polish/Polski)
-* de (German/Deutsch) (by Tigerkatze)
-* es (Spanish/Español) (by POEditor contributors)
-* hu (Hungarian/Magyar) (by POEditor contributors)
-* vn (Vietnamese/Việt) (by POEditor contributors)
-* zh (Chinese (Simplified)/简体中文) (by POEditor contributors)
-* kr (Korean/한국의) (by POEditor contributors)
+* ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-gb.png) default (English)
+* ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-pl.png) pl (Polish/Polski)
+* ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-de.png) de (German/Deutsch) (by Tigerkatze)
+* ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-es.png) es (Spanish/Español) (by POEditor contributors)
+* ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-hu.png) hu (Hungarian/Magyar) (by POEditor contributors)
+* ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-vn.png) vn (Vietnamese/Việt) (by POEditor contributors)
+* ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-cn.png) zh (Chinese (Simplified)/简体中文) (by POEditor contributors)
+* ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-kr.png) kr (Korean/한국의) (by POEditor contributors)
 
 ***
 
