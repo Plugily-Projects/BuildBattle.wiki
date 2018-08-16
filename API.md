@@ -17,7 +17,7 @@
 * [BBGameStartEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgamestartevent) [3.0.0]
 * [BBGameEndEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgameendevent) [3.0.0]
 * [BBGameStateChangeEvent](https://github.com/Plajer-Lair/BuildBattle/wiki/API#bbgamestatechangeevent) [3.0.0]
-
+* BBPlayerStatisticChangeEvent [3.4.1]
 
 ***
 
