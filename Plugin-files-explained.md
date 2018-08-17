@@ -67,6 +67,8 @@ To change locale of plugin go to **config.yml** and modify **locale** value.
 * ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-vn.png) vn (Vietnamese/Việt) (by POEditor contributors)
 * ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-cn.png) zh (Chinese (Simplified)/简体中文) (by POEditor contributors)
 * ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-kr.png) kr (Korean/한국의) (by POEditor contributors)
+* ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-tr.png) tr (Turkish/Türk) (by POEditor contributors)
+* ![](https://www.icon2s.com/wp-content/uploads/2013/08/00_cctld-id.png) id (Indonesian/Indonesia) (by POEditor contributors)
 
 ***
 
