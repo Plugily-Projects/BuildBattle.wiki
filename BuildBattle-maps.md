@@ -2,8 +2,8 @@
 In this section, you can download some additional maps for your server.
 
 ## Table of contents
-* [Abstract](https://github.com/Plajer-Lair/BuildBattle/wiki/BuildBattle-maps-maps#abstract)
-* [Candyland](https://github.com/Plajer-Lair/BuildBattle/wiki/BuildBattle-maps-maps#candyland)
+* [Abstract](https://github.com/Plajer-Lair/BuildBattle/wiki/BuildBattle-maps#abstract)
+* [Candyland](https://github.com/Plajer-Lair/BuildBattle/wiki/BuildBattle-maps#candyland)
 
 ## Abstract
 **Abstract map from original Build Battle map pack**
