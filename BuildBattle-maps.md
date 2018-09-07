@@ -1,14 +1,16 @@
-# BuildBattle custom maps
+# Build Battle custom maps
 In this section, you can download some additional maps for your server.
 
-❗️ **Configuration is not included with the map!**
-
 ## Table of contents
-* [BuildBattle Arena](https://github.com/Plajer-Lair/BuildBattle/wiki/Village-Defense-maps#buildbattle)
+* [Abstract](https://github.com/Plajer-Lair/BuildBattle/wiki/Village-Defense-maps#abstract)
 
-## Build Battle Arena
-**Download link:** http://www.mediafire.com/file/fnc0iv81q0y9ni1/BuildBattleMap.zip
+## Abstract
+**Abstract map from original Build Battle map pack**
+
+**Download link:** http://www.mediafire.com/file/566p5uv6xv6831p/Abstract_-_configs_and_map.zip/file
+
+**Coordinates:** 0, 100, 0
 
 **Screenshots:**
 
-![](https://i.imgur.com/Vdw7jlG.jpg)
+![](https://i.imgur.com/Ok742W4.jpg)
