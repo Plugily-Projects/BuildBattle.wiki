@@ -3,6 +3,7 @@ In this section, you can download some additional maps for your server.
 
 ## Table of contents
 * [Abstract](https://github.com/Plajer-Lair/BuildBattle/wiki/Village-Defense-maps#abstract)
+* [Candyland](https://github.com/Plajer-Lair/BuildBattle/wiki/Village-Defense-maps#candyland)
 
 ## Abstract
 **Abstract map from original Build Battle map pack**
@@ -14,3 +15,14 @@ In this section, you can download some additional maps for your server.
 **Screenshots:**
 
 ![](https://i.imgur.com/Ok742W4.jpg)
+
+## Candyland
+**Candyland map from original Build Battle map pack**
+
+**Download link:** http://www.mediafire.com/file/xdil72mwi9k29ih/Candyland_-_config_and_map.zip/file
+
+**Coordinates:** 0, 100, 0
+
+**Screenshots:**
+
+![](https://i.imgur.com/vfWs9j4.jpg)
