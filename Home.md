@@ -1,3 +1,18 @@
+<p style="text-align:center"><a href="https://plajer.xyz/wiki/mc/buildbattle/index.php"><img src="https://i.imgur.com/ArAQo4Y.png"></a></p>
+
+
+***
+
+
+***
+
+
+***
+
+
+***
+
+
 ![](https://i.imgur.com/dplq0h0.png)
 ## Build Battle 3 official wiki!
 
