@@ -1,3 +1,4 @@
+[![](https://i.imgur.com/gqFcKep.png)](https://plajer.xyz/wiki/mc/buildbattle/index.php)
 ![](https://i.imgur.com/M4TL0OH.png)
 ### **General**
 * [Home](https://github.com/Plajer-Lair/BuildBattle/wiki)
